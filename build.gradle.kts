@@ -23,7 +23,7 @@ repositories {
 dependencies {
   compileOnly("io.papermc.paper:paper-api:26.3.build.273-stable")
   compileOnly("me.clip:placeholderapi:2.12.3")
-  compileOnly("com.djrapitops:plan-api:5.9-R1.4")
+  compileOnly("com.djrapitops:plan-api:5.9-R1.5")
   compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
   compileOnly("com.github.NEZNAMY:TAB-API:6.1.2")
   implementation("org.jetbrains.kotlinx:kotlinx-serialization-core:1.13.0")
