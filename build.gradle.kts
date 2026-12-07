@@ -1,8 +1,8 @@
 import io.papermc.hangarpublishplugin.model.Platforms
 
 plugins {
-  kotlin("jvm") version "2.4.21"
-  kotlin("plugin.serialization") version "2.4.21"
+  kotlin("jvm") version "2.5.0"
+  kotlin("plugin.serialization") version "2.5.0"
   id("com.gradleup.shadow") version "9.6.1"
   id("com.modrinth.minotaur") version "2.10.0"
   id("io.papermc.hangar-publish-plugin") version "0.1.4"
