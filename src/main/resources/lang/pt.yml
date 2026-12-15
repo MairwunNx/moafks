@@ -7,13 +7,13 @@ auto_enter: "<color:#B388FF>»</color> <gray>Você está AFK: nada pode te machu
 auto_enter_broadcast: "<color:#B388FF>»</color> <white><player></white> <gray>se afastou do teclado.</gray>"
 
 # /afk e /afk <motivo>: para o jogador e depois para os demais.
-manual_enter: "<color:#B388FF>»</color> <gray>Você está AFK. Mexa-se ou digite</gray> <white>/afk</white> <gray>quando voltar.</gray>"
+manual_enter: "<color:#B388FF>»</color> <gray>Você está AFK. Bom descanso! Mexa-se ou digite</gray> <white>/afk</white> <gray>quando voltar.</gray>"
 manual_enter_reason: "<color:#B388FF>»</color> <gray>Você está AFK:</gray> <white><reason></white><gray>. Mexa-se ou digite</gray> <white>/afk</white> <gray>quando voltar.</gray>"
 manual_enter_broadcast: "<color:#B388FF>»</color> <white><player></white> <gray>se afastou do teclado.</gray>"
 manual_enter_broadcast_reason: "<color:#B388FF>»</color> <white><player></white> <gray>se afastou:</gray> <white><reason></white>"
 
 # A volta; <time> é quanto tempo ficou fora.
-exit: "<color:#69F0AE>«</color> <gray>Você ficou fora por</gray> <white><time></white><gray>.</gray>"
+exit: "<color:#69F0AE>«</color> <gray>Bem-vindo de volta! Você ficou fora por</gray> <white><time></white><gray>.</gray>"
 exit_broadcast: "<color:#69F0AE>«</color> <white><player></white> <gray>voltou depois de</gray> <white><time></white><gray>.</gray>"
 
 # Por que /afk não funciona agora.
