@@ -2,18 +2,18 @@
 
 ![Mo’Afks: step away, stay safe](https://raw.githubusercontent.com/MairwunNx/moafks/master/media/hero.webp)
 
-🛡️ **Mo’Afks** lets players step away without worry. Type `/afk`, or stand idle for a few minutes, and your character goes into a safe AFK mode: nothing hurts or pushes you, mobs leave you alone, and you don’t keep the night from passing. Move, and you’re back.
+**Mo’Afks** gives players a safe AFK mode. Type `/afk`, or stand idle for a few minutes, and your character goes into a safe AFK mode: nothing hurts or pushes you, mobs leave you alone, and you don’t keep the night from passing. Move, and you’re back.
 
 ## What you get
 
-- 🛡️ **Nothing hurts or moves an AFK player:** no damage, fire, drowning, or hunger, no knockback, and projectiles fly through. A fall into the void brings them back.
-- 👻 **Mobs leave them alone:** nothing targets them, wardens don’t hear them, phantoms don’t come, and Bad Omen doesn’t start a raid.
-- 🌙 **AFK players don’t block the night.** One friend away from the keyboard no longer keeps everyone in the dark.
-- ⚖️ **The protection doesn’t pay off.** Nobody goes AFK mid-fight, mid-fall, or with a mob on their heels, and AFK players pick up no items or experience.
-- 🔙 **Coming back is up to the player.** A key press, a click, or a chat line brings them back. Water and pistons don’t. A dangerous spot moves them somewhere safe.
-- 🌍 **Every player reads their own language,** picked by IP or by their own choice. English, Russian, Spanish, Portuguese, and German come bundled.
-- ✨ **Everyone sees who’s away:** a ring of particles and an [AFK] mark. Add a time limit with a kick if you want one. Vanished players stay hidden.
-- 🧩 **It fits your server:** PlaceholderAPI, TAB, MiniPlaceholders, Plan, WorldAPI, and Allay if you have them, a Grafana dashboard, and `/moafks reload` without a restart.
+- **Nothing hurts or moves an AFK player:** no damage, fire, drowning, or hunger, no knockback, and projectiles fly through. A fall into the void brings them back.
+- **Mobs leave them alone:** nothing targets them, wardens don’t hear them, phantoms don’t come, and Bad Omen doesn’t start a raid.
+- **AFK players don’t block the night.** One friend away from the keyboard no longer keeps everyone in the dark.
+- **The protection doesn’t pay off.** Nobody goes AFK mid-fight, mid-fall, or with a mob on their heels, and AFK players pick up no items or experience.
+- **Coming back is up to the player.** A key press, a click, or a chat line brings them back. Water and pistons don’t. A dangerous spot moves them somewhere safe.
+- **Every player reads their own language,** picked by IP or by their own choice. English, Russian, Spanish, Portuguese, and German come bundled.
+- **Everyone sees who’s away:** a ring of particles and an [AFK] mark. Add a time limit with a kick if you want one. Vanished players stay hidden.
+- **It fits your server:** PlaceholderAPI, TAB, MiniPlaceholders, Plan, WorldAPI, and Allay if you have them, a Grafana dashboard, and `/moafks reload` without a restart.
 
 <p align="center"><img src="https://raw.githubusercontent.com/MairwunNx/moafks/master/media/screenshots/afk.gif" width="760" alt="Lena types /afk making dinner, a ring of particles appears around her, and zombies and a skeleton walk up and leave her alone">
   <br><sub>Lena types <code>/afk making dinner</code>, and the mobs that come leave her alone</sub></p>

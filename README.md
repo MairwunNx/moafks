@@ -13,24 +13,20 @@
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/MairwunNx/moafks"></a>
 </p>
 
-🛡️ **Mo’Afks** lets players on Paper servers step away without worry. Type `/afk`, or stand idle for a few minutes, and your character goes into a safe AFK mode: nothing hurts or pushes you, mobs leave you alone, and you don’t keep the night from passing. Move, and you’re back.
+**Mo’Afks** gives players on Paper servers a safe AFK mode. Type `/afk`, or stand idle for a few minutes, and your character goes into a safe AFK mode: nothing hurts or pushes you, mobs leave you alone, and you don’t keep the night from passing. Move, and you’re back.
 
 [Русская версия](https://github.com/MairwunNx/moafks/blob/master/README.RU.md)
 
-[![Play on Moonlands: pure vanilla, hard mobs, AI, claims. minecraft.mairwunnx.com](https://raw.githubusercontent.com/MairwunNx/moafks/master/media/og-adv-image.png)](https://minecraft.mairwunnx.com)
-
-Mo’Afks runs on Moonlands, my hard survival server with friends. Join at `minecraft.mairwunnx.com`, type `/afk`, and see what it keeps away.
-
 ## What you get
 
-- 🛡️ **Nothing hurts or moves an AFK player:** no damage, fire, drowning, or hunger, no knockback, and projectiles fly through. A fall into the void brings them back.
-- 👻 **Mobs leave them alone:** nothing targets them, wardens don’t hear them, phantoms don’t come, and Bad Omen doesn’t start a raid.
-- 🌙 **AFK players don’t block the night.** One friend away from the keyboard no longer keeps everyone in the dark.
-- ⚖️ **The protection doesn’t pay off.** Nobody goes AFK mid-fight, mid-fall, or with a mob on their heels, and AFK players pick up no items or experience.
-- 🔙 **Coming back is up to the player.** A key press, a click, or a chat line brings them back. Water and pistons don’t. A dangerous spot moves them somewhere safe.
-- 🌍 **Every player reads their own language,** picked by IP or by their own choice. English, Russian, Spanish, Portuguese, and German come bundled.
-- ✨ **Everyone sees who’s away:** a ring of particles and an [AFK] mark. Add a time limit with a kick if you want one. Vanished players stay hidden.
-- 🧩 **It fits your server:** PlaceholderAPI, TAB, MiniPlaceholders, Plan, WorldAPI, and Allay if you have them, a Grafana dashboard, and `/moafks reload` without a restart.
+- **Nothing hurts or moves an AFK player:** no damage, fire, drowning, or hunger, no knockback, and projectiles fly through. A fall into the void brings them back.
+- **Mobs leave them alone:** nothing targets them, wardens don’t hear them, phantoms don’t come, and Bad Omen doesn’t start a raid.
+- **AFK players don’t block the night.** One friend away from the keyboard no longer keeps everyone in the dark.
+- **The protection doesn’t pay off.** Nobody goes AFK mid-fight, mid-fall, or with a mob on their heels, and AFK players pick up no items or experience.
+- **Coming back is up to the player.** A key press, a click, or a chat line brings them back. Water and pistons don’t. A dangerous spot moves them somewhere safe.
+- **Every player reads their own language,** picked by IP or by their own choice. English, Russian, Spanish, Portuguese, and German come bundled.
+- **Everyone sees who’s away:** a ring of particles and an [AFK] mark. Add a time limit with a kick if you want one. Vanished players stay hidden.
+- **It fits your server:** PlaceholderAPI, TAB, MiniPlaceholders, Plan, WorldAPI, and Allay if you have them, a Grafana dashboard, and `/moafks reload` without a restart.
 
 <p align="center"><img src="https://raw.githubusercontent.com/MairwunNx/moafks/master/media/screenshots/afk.gif" width="760" alt="Lena types /afk making dinner, a ring of particles appears around her, and zombies and a skeleton walk up and leave her alone">
   <br><sub>Lena types <code>/afk making dinner</code>, and the mobs that come leave her alone</sub></p>
@@ -49,6 +45,10 @@ The [wiki](https://github.com/MairwunNx/moafks/wiki) has the manual.
 
 **For developers:** [Building from source](https://github.com/MairwunNx/moafks/wiki/Building-from-source) · [Development](https://github.com/MairwunNx/moafks/wiki/Development) · [Releasing](https://github.com/MairwunNx/moafks/wiki/Releasing)
 
+## Try it live
+
+Mo’Afks runs on Moonlands, my hard survival server. Join at `minecraft.mairwunnx.com`, type `/afk`, and let a zombie try.
+
 ## Related projects
 
 - **[Moonlands](https://minecraft.mairwunnx.com)** – the hard-survival server where all of these run.
@@ -65,8 +65,9 @@ The [wiki](https://github.com/MairwunNx/moafks/wiki) has the manual.
 
 ## Content disclosures
 
-- 🤖 **AI-generated code.** AI agents wrote much of the code.
-- 🌍 **Languages by country** come from a DB-IP database the server downloads, and the lookup stays on the server.
-- No generative AI, telemetry, paid features, or ads.
+- **AI-generated code.** AI agents wrote much of the code.
+- **Languages by country** come from a DB-IP database the server downloads, and the lookup stays on the server.
+- **Anonymous counts** go to bStats: player languages, how players go AFK, and AFK minutes, never names or addresses. `metrics: false` turns it off.
+- No generative AI, paid features, or ads.
 
 > Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
