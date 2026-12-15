@@ -7,13 +7,13 @@ auto_enter: "<color:#B388FF>»</color> <gray>Вы в режиме AFK, вам н
 auto_enter_broadcast: "<color:#B388FF>»</color> <white><player></white> <gray>отошёл от клавиатуры.</gray>"
 
 # /afk и /afk <причина>: самому игроку, затем всем остальным.
-manual_enter: "<color:#B388FF>»</color> <gray>Вы в режиме AFK. Хорошего отдыха! Когда вернётесь, двигайтесь или введите</gray> <white>/afk</white><gray>.</gray>"
+manual_enter: "<color:#B388FF>»</color> <gray>Вы в режиме AFK. Когда вернётесь, двигайтесь или введите</gray> <white>/afk</white><gray>.</gray>"
 manual_enter_reason: "<color:#B388FF>»</color> <gray>Вы в режиме AFK:</gray> <white><reason></white><gray>. Когда вернётесь, двигайтесь или введите</gray> <white>/afk</white><gray>.</gray>"
 manual_enter_broadcast: "<color:#B388FF>»</color> <white><player></white> <gray>отошёл от клавиатуры.</gray>"
 manual_enter_broadcast_reason: "<color:#B388FF>»</color> <white><player></white> <gray>отошёл:</gray> <white><reason></white>"
 
 # Возвращение; <time> — сколько игрок отсутствовал.
-exit: "<color:#69F0AE>«</color> <gray>С возвращением! Вас не было</gray> <white><time></white><gray>.</gray>"
+exit: "<color:#69F0AE>«</color> <gray>Вас не было</gray> <white><time></white><gray>.</gray>"
 exit_broadcast: "<color:#69F0AE>«</color> <white><player></white> <gray>вернулся, его не было</gray> <white><time></white><gray>.</gray>"
 
 # Почему /afk сейчас не работает.
