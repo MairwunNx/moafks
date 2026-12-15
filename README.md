@@ -69,4 +69,4 @@ The [wiki](https://github.com/MairwunNx/moafks/wiki) has the manual.
 - 🌍 **Languages by country** come from a DB-IP database the server downloads, and the lookup stays on the server.
 - No generative AI, telemetry, paid features, or ads.
 
-> 🫡 Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
+> Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
