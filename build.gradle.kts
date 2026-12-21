@@ -25,7 +25,7 @@ dependencies {
   compileOnly("me.clip:placeholderapi:2.12.3")
   compileOnly("com.djrapitops:plan-api:5.9-R1.5")
   compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
-  compileOnly("com.github.NEZNAMY:TAB-API:6.2.1")
+  compileOnly("com.github.NEZNAMY:TAB-API:6.3.0")
   implementation("org.jetbrains.kotlinx:kotlinx-serialization-core:1.13.0")
   implementation("com.charleskorn.kaml:kaml:0.104.0")
   implementation("com.maxmind.db:maxmind-db:4.2.0")

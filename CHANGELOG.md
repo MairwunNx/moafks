@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub and Modrinth.
 
+## 2.5.5
+
+- Built against TAB’s API 6.3.0.
+
 ## 2.5.4
 
 - Built against Paper 26.3 build 273, Kotlin 2.5.0, and Plan’s API 5.9-R1.5.
