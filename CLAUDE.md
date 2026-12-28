@@ -1,6 +1,6 @@
 # Mo’Afks: notes for AI agents
 
-A Paper 26.3 plugin that gives players a safe AFK mode, with `/afk` or after standing idle: nothing hurts or moves them, mobs leave them alone, and they don't keep the night from passing. Messages reach each player in their own language: the one they chose with `/moafks language`, else picked by IP. README.md is the shop window (what it gives, badges, how to start, related projects); README.RU.md is its Russian copy. The manual lives in the GitHub wiki (`https://github.com/MairwunNx/moafks.wiki.git`, English only): installation, how AFK works, commands, configuration, languages, integrations, FAQ, and the developer pages. Moonlands, the owner's server (MairwunNx/minecraft), is where it's meant to run.
+A Paper 26.4.1 plugin that gives players a safe AFK mode, with `/afk` or after standing idle: nothing hurts or moves them, mobs leave them alone, and they don't keep the night from passing. Messages reach each player in their own language: the one they chose with `/moafks language`, else picked by IP. README.md is the shop window (what it gives, badges, how to start, related projects); README.RU.md is its Russian copy. The manual lives in the GitHub wiki (`https://github.com/MairwunNx/moafks.wiki.git`, English only): installation, how AFK works, commands, configuration, languages, integrations, FAQ, and the developer pages. Moonlands, the owner's server (MairwunNx/minecraft), is where it's meant to run.
 
 ## Talking to the owner
 
@@ -53,7 +53,7 @@ A Paper 26.3 plugin that gives players a safe AFK mode, with `/afk` or after sta
 
 ## Events
 
-Every Paper 26.3 event that could hurt or move an AFK player, let them gain something, or mean they're back. “AFK” below means the player the event is about is in AFK mode.
+Every Paper 26.4.1 event that could hurt or move an AFK player, let them gain something, or mean they're back. “AFK” below means the player the event is about is in AFK mode.
 
 ### Protection
 
@@ -71,7 +71,7 @@ Every Paper 26.3 event that could hurt or move an AFK player, let them gain some
 | `EntityCollideWithEntityEvent` | Not used: collidable covers it | — |
 | `ProjectileHitEvent` | Cancelled when it hits an AFK player: arrows, tridents, snowballs, eggs, ender pearls (no teleport onto them), wind charges, fishing hooks fly through | `protection.projectiles` |
 | `PlayerFishEvent`, state `CAUGHT_ENTITY` | Cancelled when the hooked entity is AFK: a rod that hooked them earlier can't reel them in | `protection.projectiles` |
-| `EntityPotionEffectEvent` | Harmful effects being added or changed are cancelled, unless by command; beneficial ones stay. Effects already running keep ticking, their damage cancelled | `protection.effects` |
+| `EntityPotionEffectEvent` | Harmful effects being added or changed are cancelled, unless by command; beneficial ones stay. Freezing (26.4, from frostbites, their ice balls, and potions) is harmful. Effects already running keep ticking, their damage cancelled | `protection.effects` |
 | `PotionSplashEvent`, `LingeringPotionSplashEvent`, `AreaEffectCloudApplyEvent` | Not handled: their effects pass through `EntityPotionEffectEvent`, instant damage through `EntityDamageEvent` | `protection.effects`, `protection.damage` |
 | `EntityEffectTickEvent` | Not used: damage covers poison and wither | — |
 | `FoodLevelChangeEvent` | Drops cancelled. Eating is an interaction, which ends AFK first | `protection.hunger` |
@@ -89,6 +89,7 @@ Every Paper 26.3 event that could hurt or move an AFK player, let them gain some
 | `VehicleEntityCollisionEvent` | Cancelled for AFK players: no pickup, no push | `protection.vehicles` |
 | `PlayerLeashEntityEvent` | Not applicable: players can't be leashed | — |
 | `BlockPistonExtendEvent`, `BlockPistonRetractEvent` | Not cancelled: an AFK player mustn't jam machines. A piston may move them; nothing hurts them, and on return an unsafe spot moves them | `protection.damage` |
+| Brittle ice (no event) | Not handled: it cracks under an AFK player as under anyone, like a piston moving them. The fall does no damage, and on return an unsafe spot moves them | `protection.damage` |
 | Water currents, bubble columns (no event) | The client moves the player; nothing to cancel. Not activity | — |
 | `PlayerVelocityEvent` | Not handled: knockback has its own events; a plugin that sets velocity means to | — |
 | `PlayerTeleportEvent` | Inside the world: not activity; the void rescue now leads here | — |
@@ -141,14 +142,14 @@ Events other plugins cancelled still count: the player still acted.
 ## Building and testing
 
 - `./gradlew build` runs the tests and builds `build/libs/moafks-<version>.jar`, shaded and relocated under `ru.mairwunnx.moafks.libs`. JDK 25; Gradle provisions it through the foojay resolver.
-- There is no MockBukkit for Paper 26.3; tests cover `Rules`, `Settings`, `LocaleResolver`, `Usage`, `AfkStats`, and the bundled files. The rest runs on a real Paper; see “Checking a change”.
+- There is no MockBukkit for Paper 26.4.1; tests cover `Rules`, `Settings`, `LocaleResolver`, `Usage`, `AfkStats`, and the bundled files. The rest runs on a real Paper; see “Checking a change”.
 
 ## Checking a change
 
 1. `./gradlew build`: the tests and the jar.
 2. A real Paper with the jar, started and stopped by the script, which fails on any error about the plugin:
    ```sh
-   python3 -I .claude/scripts/paper_smoke.py --game 26.3 --plugin build/libs/moafks-dev.jar --modrinth placeholderapi --modrinth plan --jar https://cdn.modrinth.com/data/HQyibRsN/versions/N2WfJ0ll/MiniPlaceholders-Paper-3.2.0.jar --jar https://github.com/MairwunNx/minecraft-worldapi/releases/latest/download/worldapi-paper.jar --command "papi list" --command "miniplaceholders expansions" --expect "registered internal expansion: moafks" --expect "Registered extension: Mo’Afks" --expect "^moafks$" --expect "WorldAPI found" --expect "MoAfks shares moafks: 4 resources, 0 topics" --ignore "Plan\] Failed to enable geolocation"
+   python3 -I .claude/scripts/paper_smoke.py --game 26.4.1 --plugin build/libs/moafks-dev.jar --jar https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar --modrinth plan --jar https://cdn.modrinth.com/data/HQyibRsN/versions/N2WfJ0ll/MiniPlaceholders-Paper-3.2.0.jar --jar https://github.com/MairwunNx/minecraft-worldapi/releases/latest/download/worldapi-paper.jar --command "papi list" --command "miniplaceholders expansions" --expect "registered internal expansion: moafks" --expect "Registered extension: Mo’Afks" --expect "^moafks$" --expect "WorldAPI found" --expect "MoAfks shares moafks: 4 resources, 0 topics" --ignore "Plan\] Failed to enable geolocation"
    ```
    After a change to `Allay.kt`, run it once more with Allay (`--jar` a local `allay-spigot-dev.jar` or a release) and `--expect "Expansion Mo’Afks .* is on: 3 tools, 0 items, a prompt"`, and once with an Allay before 6.33, which logs one warning.
    Pass `--game` the version the project targets, and `--build` to pin a Paper build. The script downloads Paper and Modrinth plugins into `~/.cache/paper-smoke` and keeps the server folder when something fails.
@@ -164,7 +165,7 @@ Where the versions live, for `/update-deps` and `/update-minecraft` (both in `.c
 
 - The game: `io.papermc.paper:paper-api` (twice: `compileOnly` and `testImplementation`), `gameVersions` (Modrinth) and `platformVersions` (Hangar) in `build.gradle.kts`, and `api-version` in `src/main/resources/paper-plugin.yml`. A new game version can add events that hurt, move, or reward a player: check them against “Events”.
 - PlaceholderAPI: `compileOnly("me.clip:placeholderapi:…")`, from `repo.extendedclip.com`.
-- MiniPlaceholders: `compileOnly("io.github.miniplaceholders:miniplaceholders-api:…")` from Maven Central. Its Modrinth release 3.2.0 lists games up to 26.2, so the check passes its jar with `--jar <Modrinth file URL>` instead of `--modrinth`; switch to `--modrinth miniplaceholders` once a release lists the game version.
+- MiniPlaceholders: `compileOnly("io.github.miniplaceholders:miniplaceholders-api:…")` from Maven Central. Its Modrinth release 3.2.0 lists games up to 26.2, so the check passes its jar with `--jar <Modrinth file URL>` instead of `--modrinth`; switch to `--modrinth miniplaceholders` once a release lists the game version. PlaceholderAPI's 2.12.3 lists 26.4 but not 26.4.1, so the check passes it the same way; switch back to `--modrinth placeholderapi` once a release lists the game version.
 - bStats: `implementation("org.bstats:bstats-bukkit:…")`, relocated with the rest; the jar must hold no `org/bstats/`.
 - WorldAPI's expansion API: `compileOnly("com.mairwunnx:worldapi-expansion:…")` from Maven Central, its package `v2`. Within major 2 a newer library only adds, so raise it only when the code needs something new, and say in CHANGELOG.md which WorldAPI that takes. 2.1.0 (WorldAPI 4.6.0) brought the actions; the code still runs on 2.0 without them, so check a change on WorldAPI 4.5.0 too.
 - Allay's expansion API: `compileOnly("chat.allay:allay-expansion:…")` from Maven Central, its package `v2`. Within major 2 a newer library only adds, so raise it only when the code needs something new, and say in CHANGELOG.md which Allay that takes.

@@ -2,9 +2,11 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub and Modrinth.
 
-## 2.5.6
+## 2.6.0
 
-- Built against Paper 26.3 build 278.
+- Runs on Paper 26.4.1, on its beta builds, and no longer on 26.3: servers still on 26.3 keep Mo’Afks 2.5.5.
+- 26.4’s Freezing effect counts as harmful, so frostbites, their ice balls, and potions of Freezing can’t put it on an AFK player. Ice balls fly through them, like every other projectile, and frostbites leave them alone.
+- Brittle ice still cracks under an AFK player: the fall does no harm, and on return Mo’Afks moves them off a spot that hurts.
 
 ## 2.5.5
 

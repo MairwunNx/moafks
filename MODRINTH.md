@@ -20,7 +20,7 @@
 
 ## Get started
 
-1. Put the jar in `plugins/` of a Paper 26.3 server on Java 25. With [itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io), add `moafks` to `MODRINTH_PROJECTS` instead.
+1. Put the jar in `plugins/` of a Paper 26.4.1 server on Java 25. With [itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io), add `moafks` to `MODRINTH_PROJECTS` instead.
 2. Restart the server, join, and type `/afk making dinner`.
 3. Read [First steps](https://github.com/MairwunNx/moafks/wiki/First-steps) to set the idle timer and the kick.
 

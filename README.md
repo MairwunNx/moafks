@@ -7,7 +7,7 @@
   <a href="https://modrinth.com/plugin/moafks"><img alt="Modrinth" src="https://img.shields.io/modrinth/dt/moafks?logo=modrinth&label=Modrinth&color=00AF5C"></a>
   <a href="https://hangar.papermc.io/MairwunNx/MoAfks"><img alt="Hangar" src="https://img.shields.io/hangar/dt/MoAfks?label=Hangar&color=1E88E5"></a>
   <a href="https://www.curseforge.com/projects/1766155"><img alt="CurseForge" src="https://img.shields.io/curseforge/dt/1766155?logo=curseforge&label=CurseForge&color=F16436"></a>
-  <img alt="Paper 26.3" src="https://img.shields.io/badge/Paper-26.3-F7CF0D">
+  <img alt="Paper 26.4.1" src="https://img.shields.io/badge/Paper-26.4.1-F7CF0D">
   <img alt="Java 25" src="https://img.shields.io/badge/Java-25-E76F00">
   <a href="https://github.com/MairwunNx/moafks/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/MairwunNx/moafks/build.yml?branch=master&label=build"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/MairwunNx/moafks"></a>
@@ -33,7 +33,7 @@
 
 ## Get started
 
-1. Download the jar from [Modrinth](https://modrinth.com/plugin/moafks), [Hangar](https://hangar.papermc.io/MairwunNx/MoAfks), or [GitHub](https://github.com/MairwunNx/moafks/releases/latest/download/moafks.jar) and put it in `plugins/` of a Paper 26.3 server on Java 25. With [itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io), add `moafks` to `MODRINTH_PROJECTS` instead.
+1. Download the jar from [Modrinth](https://modrinth.com/plugin/moafks), [Hangar](https://hangar.papermc.io/MairwunNx/MoAfks), or [GitHub](https://github.com/MairwunNx/moafks/releases/latest/download/moafks.jar) and put it in `plugins/` of a Paper 26.4.1 server on Java 25. With [itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io), add `moafks` to `MODRINTH_PROJECTS` instead.
 2. Restart the server, join, and type `/afk making dinner`.
 3. Read [First steps](https://github.com/MairwunNx/moafks/wiki/First-steps) to set the idle timer and the kick.
 

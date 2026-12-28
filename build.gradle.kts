@@ -21,7 +21,7 @@ repositories {
 }
 
 dependencies {
-  compileOnly("io.papermc.paper:paper-api:26.3.build.278-stable")
+  compileOnly("io.papermc.paper:paper-api:26.4.1.build.93-beta")
   compileOnly("me.clip:placeholderapi:2.12.3")
   compileOnly("com.djrapitops:plan-api:5.9-R1.5")
   compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
@@ -35,7 +35,7 @@ dependencies {
   // So does Allay, the AI helper, for its expansion API.
   compileOnly("chat.allay:allay-expansion:2.0.0")
 
-  testImplementation("io.papermc.paper:paper-api:26.3.build.278-stable")
+  testImplementation("io.papermc.paper:paper-api:26.4.1.build.93-beta")
   testImplementation(kotlin("test"))
   testImplementation(platform("org.junit:junit-bom:6.1.3"))
   testImplementation("org.junit.jupiter:junit-jupiter")
@@ -81,7 +81,7 @@ modrinth {
   versionName = "Mo’Afks ${project.version}"
   versionType = "release"
   uploadFile.set(tasks.shadowJar)
-  gameVersions.addAll("26.3")
+  gameVersions.addAll("26.4.1")
   loaders.addAll("paper", "purpur")
   // The release workflow writes the notes to a file; a local upload falls back to the GitHub release.
   changelog = (findProperty("changelogFile") as String?)?.let { file(it).readText() }
@@ -109,7 +109,7 @@ hangarPublish {
     platforms {
       register(Platforms.PAPER) {
         jar = tasks.shadowJar.flatMap { it.archiveFile }
-        platformVersions = listOf("26.3")
+        platformVersions = listOf("26.4.1")
       }
     }
   }

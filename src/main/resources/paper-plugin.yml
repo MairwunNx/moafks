@@ -1,7 +1,7 @@
 name: MoAfks
 version: '${version}'
 main: ru.mairwunnx.moafks.MoAfksPlugin
-api-version: '26.3'
+api-version: '26.4.1'
 load: POSTWORLD
 authors: [ MairwunNx ]
 description: "A safe AFK mode for /afk or idle players: no damage, no pushing, mobs leave them alone, and they don't keep the night from passing. Messages in each player’s language, picked by IP."
